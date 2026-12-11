@@ -1,7 +1,7 @@
 <h2 align="center">👋 Hey! I'm GoldenZqqq. 🚀</h2>
 
 <div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=36BCF7&center=true&vCenter=true&width=520&lines=AI+Agent+Application+Engineer;RAG+%2B+Tool+Calling+%2B+Evaluation;LangGraph+%C2%B7+LangChain+%C2%B7+AI+SDK+%C2%B7+MCP;Shipping+agents+that+survive+production" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=20&pause=1000&color=36BCF7&center=true&vCenter=true&width=680&lines=AI+Agent+Application+Engineer;RAG+%2B+Tool+Calling+%2B+Evaluation;LangGraph+%C2%B7+LangChain+%C2%B7+AI+SDK+%C2%B7+MCP;Agents+that+survive+production" alt="Typing SVG" />
 </div>
 
 <div align="center">
